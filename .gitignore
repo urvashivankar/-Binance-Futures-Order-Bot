@@ -1,0 +1,17 @@
+# Secrets
+.env
+api_key.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.pytest_cache/
+
+# Logging
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
